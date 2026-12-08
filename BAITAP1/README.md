@@ -1,6 +1,6 @@
 ﻿# AIDD Session 02 — Bài thực hành Lab
 
-- **Họ tên**: Nguyễn Đăng Quang
+- **Họ tên**: Trần Hữu Nhật
 - **Lớp**: CNTT1
 - **Ngày làm**: 08/12/2026
 
